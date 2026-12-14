@@ -1,0 +1,2 @@
+-- Intentionally empty: Frokey ships with no sample data.
+-- The leaderboard fills itself as signed-in users finish typing tests.

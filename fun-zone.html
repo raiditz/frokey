@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fun Zone – Typing Games, Daily Word Puzzle &amp; Achievements | Frokey</title>
+    <meta name="description" content="Play typing arcade games, solve the daily word puzzle and collect achievements on Frokey." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://frokey.pages.dev/fun-zone" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Frokey" />
+    <meta property="og:title" content="Fun Zone – Typing Games, Daily Word Puzzle &amp; Achievements | Frokey" />
+    <meta property="og:description" content="Play typing arcade games, solve the daily word puzzle and collect achievements." />
+    <meta property="og:url" content="https://frokey.pages.dev/fun-zone" />
+    <meta property="og:image" content="https://frokey.pages.dev/og-image.png?v=fk2" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico?v=fk2" sizes="any" />
+    <link rel="shortcut icon" href="/favicon.ico?v=fk2" />
+    <link rel="icon" href="favicon.svg?v=fk2" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=fk2" />
+    <link rel="manifest" href="site.webmanifest?v=fk2" />
+    <meta name="theme-color" content="#e8e8e8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" />
+      <link rel="stylesheet" href="styles.css?v=fk6" />
+      <link rel="stylesheet" href="game-themes.css?v=fk2" />
+    <script src="theme.js?v=fk3"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="topbar">
+      <a class="brand" href="/"><img class="brand-logo" src="favicon.svg?v=fk2" width="34" height="34" alt="" /><span>Fro<span class="accent">key</span></span></a>
+      <nav class="nav" id="siteNav" aria-label="Main"><a href="/">Home</a><a href="/practice">Practice</a><a href="/typing-test">Typing test</a><a class="active" aria-current="page" href="/fun-zone">Fun Zone</a><a href="/statistics">Statistics</a><a href="/settings">Settings</a><a href="/help">Help</a></nav>
+      <a class="btn btn-primary topbar-cta" href="/practice">Start typing</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+    </header>
+    <main id="main" tabindex="-1" class="container page-container fun-page">
+      <div class="page-title-row">
+        <h1>Fun Zone<span class="accent">.</span></h1>
+        <div class="fz-title-btns"><button type="button" class="btn btn-secondary" data-tn-open="ach">🏆 Achievements</button><button type="button" class="btn btn-secondary" data-tn-open="stats">📊 Game stats</button></div>
+      </div>
+      <section class="fz-top">
+        <article class="panel fz-puzzle" id="puzzle" aria-labelledby="puzTitle">
+          <div class="tn-head"><div><span class="eyebrow"></span><h2 id="puzTitle">Daily word scramble</h2></div><div class="fz-pill" id="puzStreak">🧩 0 day streak</div></div>
+          <div class="fz-cipher" id="puzWord" aria-live="polite" aria-label="Scrambled word"></div>
+          <p class="fz-hint" id="puzHint"></p>
+          <form class="fz-form" id="puzForm" autocomplete="off"><input id="puzInput" type="text" maxlength="20" placeholder="Unscramble today’s word…" aria-label="Your answer" spellcheck="false" autocapitalize="off" /><button class="btn btn-primary" type="submit">Check</button></form>
+          <p class="fz-feedback" id="puzFeedback" aria-live="polite"></p>
+          <div class="fz-tries" id="puzTries" aria-label="Attempts left"></div>
+        </article>
+      </section>
+
+      <section class="fz-games" aria-labelledby="gamesTitle">
+        <div class="section-head left"><h2 id="gamesTitle">Arcade games</h2></div>
+        <div class="fz-gcards">
+          <button type="button" class="fz-gcard g-inv" data-game="invaders"><span class="fz-art" aria-hidden="true"><img src="img/game-invaders.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="fz-tag">ARCADE SHOOTER</span><strong>Word Invaders</strong><span class="fz-desc">Type falling words before they reach your ship. Chain combos, grab golden words for extra lives and defeat boss waves.</span><span class="fz-stat" data-stat="invaders"></span><span class="fz-play">Play →</span></button>
+          <button type="button" class="fz-gcard g-mem" data-game="memory"><span class="fz-art" aria-hidden="true"><img src="img/game-memory.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="fz-tag">MEMORY CHALLENGE</span><strong>Memory Sprint</strong><span class="fz-desc">Memorise a growing sequence of words, then type it back in order. Three lives, faster rounds, bigger streak bonuses.</span><span class="fz-stat" data-stat="memory"></span><span class="fz-play">Play →</span></button>
+          <button type="button" class="fz-gcard g-scr" data-game="scramble"><span class="fz-art" aria-hidden="true"><img src="img/game-scramble.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="fz-tag">WORD PUZZLE</span><strong>Word Scramble</strong><span class="fz-desc">Unscramble as many words as you can against the clock. Every solved word adds time and chains build a streak bonus.</span><span class="fz-stat" data-stat="scramble"></span><span class="fz-play">Play →</span></button>
+          <button type="button" class="fz-gcard g-gue" data-game="guess"><span class="fz-art" aria-hidden="true"><img src="img/game-guess.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="fz-tag">WORD DETECTIVE</span><strong>Guess the Word</strong><span class="fz-desc">Find the hidden five-letter word in six tries. Green, gold and grey tiles tell you how close you are.</span><span class="fz-stat" data-stat="guess"></span><span class="fz-play">Play →</span></button>
+        </div>
+      </section>
+
+      <section class="fz-bottom">
+        <article class="panel dash-card" data-tn="ach"></article>
+      </section>
+      <footer class="site-footer">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <a class="brand" href="/"><img class="brand-logo" src="favicon.svg?v=fk2" width="34" height="34" alt="" /><span>Fro<span class="accent">key</span></span></a>
+            <p>Practice smarter, test your speed and race other typists in real time. No sign-up needed.</p>
+          </div>
+          <nav class="foot-col" aria-label="Product"><b>Product</b><a href="/practice">Practice</a><a href="/typing-test">Typing test</a><a href="/multiplayer">Multiplayer</a><a href="/fun-zone">Fun Zone</a><a href="/statistics">Statistics</a></nav>
+          <nav class="foot-col" aria-label="Resources"><b>Resources</b><a href="/help">Help centre</a><a href="/settings">Settings</a></nav>
+          <nav class="foot-col footer-links" aria-label="Footer"><b>Company</b><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a></nav>
+        </div>
+        <div class="foot-base"><span>© 2026 Frokey. All rights reserved.</span></div>
+      </footer>
+    </main>
+    <div class="fz-modal" id="fzModal" hidden role="dialog" aria-modal="true" aria-labelledby="fzTitleM">
+      <div class="fz-backdrop" data-fz-close></div>
+      <div class="fz-dialog"><button type="button" class="fz-x" data-fz-close aria-label="Close game">✕</button><div id="fzMount"></div></div>
+    </div>
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+    <script defer src="supabase-config.js?v=fk2"></script>
+    <script defer src="curriculum.js?v=fk2"></script>
+    <script defer src="app.js?v=fk5"></script>
+    <script defer src="practice-engine.js?v=fk5"></script>
+    <script defer src="ranks.js?v=fk2"></script>
+    <script defer src="leaderboard.js?v=fk3"></script>
+    <script defer src="cloud-sync.js?v=fk2"></script>
+    <script defer src="rewards.js?v=fk5"></script>
+    <script defer src="fz-words.js?v=fk2"></script>
+    <script defer src="fz-clues.js?v=fk2"></script>
+    <script defer src="fun-zone.js?v=fk2"></script>
+      <script defer src="game-themes.js?v=fk2"></script>
+  </body>
+</html>
