@@ -29,10 +29,6 @@ The platform includes an adaptive practice engine that generates lessons based o
 
 Screenshots of the application:
 
-### Home
-
-![Frokey Home](screenshots/home.png)
-
 ### Practice
 
 ![Frokey Practice](screenshots/practice.png)
@@ -45,9 +41,6 @@ Screenshots of the application:
 
 ![Frokey Multiplayer](screenshots/multiplayer.png)
 
-### Statistics
-
-![Frokey Statistics](screenshots/statistics.png)
 
 ## Technology
 
