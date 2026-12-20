@@ -1,0 +1,22 @@
+# Clean URLs: pages are linked as /practice, /statistics ... (Cloudflare Pages and Netlify serve them without .html).
+# Old .html and legacy names redirect to the clean address.
+/index.html          /                301
+/practice.html       /practice        301
+/typing-test.html    /typing-test     301
+/statistics.html     /statistics      301
+/settings.html       /settings        301
+/help.html           /help            301
+/multiplayer.html    /multiplayer     301
+/leaderboard.html    /leaderboard     301
+/fun-zone.html       /fun-zone        301
+/about.html          /about           301
+/privacy.html        /privacy         301
+/terms.html          /terms           301
+/contact.html        /contact         301
+/typing.html         /practice        301
+/typing              /practice        301
+/test.html           /typing-test     301
+/test                /typing-test     301
+/type-settings.html  /settings        301
+/type-settings       /settings        301
+
